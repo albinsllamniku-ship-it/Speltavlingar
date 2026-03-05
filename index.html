@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="icon" type="image/jpg" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpn88o6YtImWU0Byc8wGRGLGe-KFBxjddtFw&s">
+        <title>Spel Tävlingar</title>
+        <link rel="stylesheet" href="style.css">
+    </head>   
+    <body>
+        <h1>Spel Tävlingar</h1>
+        <br>
+        <p>
+         På denna hemsidan så får du tre alternativ på spel som du kan spela. Du kommer få poäng för hur långt du kommer och på slutet av månaden så delar vi ut pris till den som fick högst poäng.   
+        </p>
+        <br>
+        <form action="index.php" method="POST">
+
+            <label for="Namn">Namn:</label>
+            <input type="text" id="Namn" placeholder="Namn" minlength="6" maxlength="15" required><br>
+            
+            <label for="Efternamn">Efternamn:</label>
+            <input type="Efternamn" id="Efternamn" placeholder="Efternamn"><br>
+            
+            <label for="Email">Email:</label>
+            <input type="Email" id="Email" placeholder="Namnefternamn@gmail.com"><br>
+
+            <label for="Telefon numer">Telefon numer:</label>
+            <input type="Telefon numer" id="Telefon numer" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br>
+
+            <label for="bday">Födelsedag:</label>
+            <input type="date" id="bday"><br>
+
+            <label for="Titel">Titel:</label>
+
+            <label for="Man">Man</label>
+            <input type="radio" id="Man" value="Man" name="Titel">
+            <label for="Kvinna">Kvinna</label>
+            <input type="radio" id="Kvinna" value="Kvinna" name="Titel">
+            <label for="Vill inte säga">Vill inte säga</label>
+            <input type="radio" id="Vill inte säga" value="Vill inte säga" name="Titel"><br>
+
+            <label for="Spel">Spel:</label>
+            <select id="Spel">
+                <option value="Geometry Dash">Geometry Dash</option>
+                <option value="Block Blast">Block Blast</option>
+                <option value="Flappy Bird">Flappy Bird</option>
+            </select><br>
+
+            <label for="Prenumerera">Prenumerera:</label>
+            <input type="checkbox" id="Prenumerera"><br>
+
+            <label for="Komentar">Komentar:</label>
+            <textarea id="Komentar" rows="3" cols="25"></textarea><br>
+
+            <input type="reset"><br>
+            <input type="submit">
+
+        </form>
+        <hr>  
+        <a href="https://geometrylitepc.io/">
+        <img src="https://assets-prd.ignimgs.com/2021/12/14/geometrydash-1639510868467.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80"
+        height="200" width="200"
+        title="Går till Geometry Dash"> 
+        </a> 
+
+        <br>
+
+        <a href="https://poki.com/se/g/blocky-blast-puzzle?campaign=20476381439&adgroup=162779756875&extensionid=&targetid=kwd-333156054880&location=9196600&matchtype=e&network=g&device=c&devicemodel=&creative=698813634711&keyword=block+blast&placement=&target=&gad_source=1&gad_campaignid=20476381439&gbraid=0AAAAADlg9ZH79z42ZbY4sXbEr_KJnRShB&gclid=EAIaIQobChMI8Nn834HRkgMVaQuiAx1kRiArEAAYASAAEgL5T_D_BwE">
+        <img src="https://play-lh.googleusercontent.com/R0qgNDYYHbRhw6JFsdEbDMqONplEvJx0m0W9wzYVvY3eNF1c2rfBWYjQxW0sLEzFe1E"
+        height="200" width="200"
+        title="Går till Block Blast">
+        </a>
+
+        <br>
+
+        <a href="https://flappybird.io/">
+        <img src="https://upload.wikimedia.org/wikipedia/en/0/0a/Flappy_Bird_icon.png"
+        height="200" width="200"
+        title="Går till Flappy Bird">
+        </a>
+    </body>
+</html>
